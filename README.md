@@ -5,7 +5,7 @@
 | **Project Name** | VaniVerse SoloForge |
 | **Hackathon** | VaniSangam Hackathon |
 | **Organizer** | BHASHINI (DIBD) & Intel India |
-| **Hackathon URL** | NA |
+| **Hackathon URL** | [Event Page](https://bhashini.gov.in/sahyogi/hackathon/vanisangam-hackathon) |
 | **Team Name** | VaniVerse SoloForge |
 | **Team Lead** | Divyanshu Patel |
 
